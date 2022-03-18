@@ -28,22 +28,22 @@ CIT (Cash-in-transit)
 
 ## API
 Delivery management
-| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | 
-| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- |
-| GET    |/api/delivery-management/cit/{id} | Get information about CIT |  | JSON
-| POST   |/api/delivery-management/cit | Create new CIT | JSON |
-| POST   |/api/delivery-management/cit/{id}/receive | Set status to "Received" and update delivery truck info | JSON |
-| POST   |/api/delivery-management/cit/{id}/deliver | Set status to "Delivered" | JSON |
-| POST   |/api/delivery-management/cit/{id}/confirm | Set status to "Confirmed" and update cash amount received | JSON |
+| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | Caller |
+| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
+| GET    |/api/delivery-management/cit/{id} | Get information about CIT |  | JSON | Center
+| POST   |/api/delivery-management/cit | Create new CIT | JSON | | Center
+| POST   |/api/delivery-management/cit/{id}/receive | Set status to "Received" and update delivery truck info | JSON | | Truck
+| POST   |/api/delivery-management/cit/{id}/deliver | Set status to "Delivered" | JSON | | Truck
+| POST   |/api/delivery-management/cit/{id}/confirm | Set status to "Confirmed" and update cash amount received | JSON | | Center
 
 Truck management
-| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | 
-| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- |
-| GET    |/api/truck-management/truck/{id} | Get information about a truck | | JSON
-| POST   |/api/truck-management/truck/{id}/updateLocation | Update location of a truck | | JSON
+| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | Caller |
+| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
+| GET    |/api/truck-management/truck/{id} | Get information about a truck | | JSON | Dashboard
+| POST   |/api/truck-management/truck/{id}/updateLocation | Update location of a truck | JSON | | Truck IoT
 
 Center management
-| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | 
-| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- |
-| GET    |/api/center-management/center/{id} | Get information about a center | | JSON
+| Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | Caller |
+| ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
+| GET    |/api/center-management/center/{id} | Get information about a center | | JSON | Dashboard
 
