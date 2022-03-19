@@ -40,7 +40,8 @@ Delivery management
 Truck management
 | Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | Caller |
 | ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
-| GET    |/api/truck-management/truck/{id} | Get information about a truck | | JSON | Dashboard
+| GET    |/api/truck-management/truck/{id} | Get information of a truck | | JSON | Dashboard
+| GET    |/api/truck-management/trucks | Get information of all trucks | | JSON | Dashboard
 | POST   |/api/truck-management/truck/{id}/updateLocation | Update location of a truck | JSON | | Truck IoT
 
 Center management
