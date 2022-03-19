@@ -46,4 +46,5 @@ Center management
 | Method | Url                  | Description          | Sample Valid Request Body | Sample Valid Response Body | Caller |
 | ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
 | GET    |/api/center-management/center/{id} | Get information about a center | | JSON | Dashboard
+| POST   |/api/center-management/center/{id}/updateBalance | Update balance of the center | JSON | | Center 
 
