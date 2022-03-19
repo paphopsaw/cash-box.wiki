@@ -18,6 +18,7 @@ CIT (Cash-in-transit)
 * Amount THB
 * Amount USD
 * Status (Generated, Received, Delivered, Confirmed)
+* Time last updated
 * Time created
 * Time received
 * Delivery truck ID
