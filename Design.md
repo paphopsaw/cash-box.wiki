@@ -9,6 +9,7 @@ Center
 Truck
 * ID
 * Location
+* Time updated
 
 CIT (Cash-in-transit)
 * ID
