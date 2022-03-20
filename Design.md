@@ -34,7 +34,7 @@ Delivery management
 | ------ | -------------------- | -------------------- | ------------------------- | -------------------------- | ------ |
 | GET    |/api/delivery-management/cit/{id} | Get information about a CIT |  | JSON | Center
 | GET    |/api/delivery-management/cit/{id}/label | Get information about a CIT only for label (no amount) |  | JSON | Center (Label generator)
-| GET    |/api/delivery-management/cit/{year}/{month}/{date} | Get CITs last updated in specific date |  | JSON | Report generator
+| GET    |/api/delivery-management/cits/{year}/{month}/{date} | Get CITs last updated in specific date |  | JSON | Report generator
 | POST   |/api/delivery-management/cit | Create new CIT | JSON | | Center
 | POST   |/api/delivery-management/cit/{id}/receive | Set status to "Received" and update delivery truck info | JSON | | Truck
 | POST   |/api/delivery-management/cit/{id}/deliver | Set status to "Delivered" | JSON | | Truck
